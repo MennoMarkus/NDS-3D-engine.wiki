@@ -1,5 +1,9 @@
 Welcome to the NDS-3D-engine wiki!
 
+## Build
+Download and install [DevkitPro](https://github.com/devkitPro/installer/releases), make sure to install NDS when asked.
+Run the included make file.
+
 ## NDS documentation and resources
 - [NDS homebrew development guide introduction](http://osdl.esperide.com/main/documentation/misc/nintendo-DS/homebrew-guide/HomebrewForDS.html#3D)
 - [General NDS documentation](http://problemkaputt.de/gbatek.htm)
