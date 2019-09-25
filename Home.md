@@ -12,3 +12,5 @@ Run the included make file.
 - [NDS Memory map](http://www.appuntidigitali.it/site/wp-content/uploads/Dov_DS_MemoryMap.png)
 - [Various DS resources and tools database](https://filetrip.net/nds-downloads/utilities/development-tools-resources/)
 - [LibNDS Examples](https://github.com/devkitPro/nds-examples)
+- [Patater DS Tutorial](https://patater.com/files/projects/manual/manual.html#id2612791)
+- [Homebrew Nintendo Guide (bit outdated)](http://double.nz/nintendo_ds/index.html)
