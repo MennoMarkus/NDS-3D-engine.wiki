@@ -14,6 +14,7 @@ Run the included make file.
 - [LibNDS Examples](https://github.com/devkitPro/nds-examples)
 - [Patater DS Tutorial](https://patater.com/files/projects/manual/manual.html#id2612791)
 - [Homebrew Nintendo Guide (bit outdated)](http://double.nz/nintendo_ds/index.html)
+- [NDS programs and demos](https://gamebrew.org/wiki/List_of_DS_homebrew_applications)
 
 ## NDS Tools
 - [NDS Texture compressor ](https://kvance.com/dstexcomp/)
